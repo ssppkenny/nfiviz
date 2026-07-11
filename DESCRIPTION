@@ -1,0 +1,36 @@
+Package: nfiviz
+Title: Visualize NostalgiaForInfinityX7 Trading Strategy Signals
+Version: 0.1.0
+Authors@R: c(
+    person("NFTrade", "User", email = "user@example.com", role = c("aut", "cre"))
+    )
+Description: Reads Freqtrade's tradesv3.sqlite database, downloads
+    historical OHLCV candles from Bybit's public REST API, computes
+    the NostalgiaForInfinityX7 strategy indicators (RSI, AROONU,
+    StochRSI, Bollinger Bands, etc.) and produces multi-panel
+    ggplot2 visualizations showing exactly which signals
+    caused each trade.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.0.0)
+Imports:
+    httr,
+    jsonlite,
+    RSQLite,
+    DBI,
+    TTR,
+    ggplot2,
+    gridExtra,
+    grid,
+    lubridate,
+    dplyr,
+    tidyr,
+    scales,
+    zoo
+Suggests:
+    arrow,
+    plotly,
+    knitr,
+    rmarkdown
+Config/roxygen2/version: 8.0.0
